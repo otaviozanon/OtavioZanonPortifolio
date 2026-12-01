@@ -37,6 +37,7 @@ import {
   SiSocketdotio,
   SiPython,
   SiRust,
+  SiDotnet,
   SiVite,
   SiJson,
 } from "react-icons/si";
@@ -212,6 +213,7 @@ export default function Projects({ isDark }: ProjectsProps) {
                 icon: TbBrandPowershell,
                 color: "#5391FE",
               },
+              { name: "C#", icon: TbBrandCSharp, color: "#239120" },
             ],
             githubUrl: "https://github.com/otaviozanon/SETTDash",
           },
@@ -232,12 +234,8 @@ export default function Projects({ isDark }: ProjectsProps) {
             name: t("projects.settvpn.name"),
             description: t("projects.settvpn.description"),
             tech: [
-              {
-                name: "PowerShell",
-                icon: TbBrandPowershell,
-                color: "#5391FE",
-              },
               { name: "C#", icon: TbBrandCSharp, color: "#239120" },
+              { name: ".NET", icon: SiDotnet, color: "#512BD4" },
             ],
             githubUrl: "https://github.com/otaviozanon/SettVPN",
           },

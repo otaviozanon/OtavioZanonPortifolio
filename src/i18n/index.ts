@@ -61,7 +61,7 @@ const resources = {
 
       "projects.settvpn.name": "SETT VPN",
       "projects.settvpn.description":
-        "Cliente VPN gratuito para Windows. Busca servidores grátis automaticamente, conecta via Xray-core embutido e expõe proxy SOCKS5",
+        "Cliente VPN gratuito para Windows. Busca servidores grátis automaticamente, conecta via Xray-core embutido em modo proxy SOCKS5 ou TUN",
 
       "projects.settutilityextension.name": "SETTUtilityExtension",
       "projects.settutilityextension.description":
@@ -207,7 +207,7 @@ const resources = {
 
       "projects.settvpn.name": "SETT VPN",
       "projects.settvpn.description":
-        "Free VPN client for Windows. Auto-fetches free server configs, connects via embedded Xray-core and exposes a SOCKS5 proxy",
+        "Free VPN client for Windows. Auto-fetches free server configs and connects via embedded Xray-core in SOCKS5 proxy or TUN mode",
 
       "projects.settutilityextension.name": "SETTUtilityExtension",
       "projects.settutilityextension.description":
